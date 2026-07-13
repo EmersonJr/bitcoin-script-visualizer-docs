@@ -1,0 +1,14 @@
+site_name: Bitcoin Script Visual Debugger
+
+theme:
+  name: material
+
+nav:
+  - Home: index.md
+  - Arquitetura: architecture.md
+  - Etapas:
+      - Validação: validation.md
+      - Parser: parser.md
+      - Classificação: classification.md
+      - Simulação: simulation.md
+  - Interface Web: frontend.md
