@@ -51,3 +51,8 @@ A documentação está organizada nas seguintes seções:
 - [Classificação](classification.md) — identificação do tipo de script.
 - [Simulação](simulation.md) — execução passo a passo da máquina de pilha.
 - [Interface Web](frontend.md) — funcionamento da interface gráfica.
+
+## Links para apresentação e github
+
+- [Apresentação](https://youtu.be/kYDPRp-u64c)
+- [GitHub](https://github.com/Prof-Edil/projeto-final-grupo2)
